@@ -19,3 +19,5 @@
 * [Output channels](https://github.com/Tugcga/SoftLux/wiki/Output-channels)
 
 * [Standalone rendering](https://github.com/Tugcga/SoftLux/wiki/Standalone-renering)
+
+*[Network rendering](https://github.com/Tugcga/SoftLux/wiki/Network-rendering)
