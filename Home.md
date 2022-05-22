@@ -22,4 +22,4 @@
 
 * [Standalone rendering](https://github.com/Tugcga/SoftLux/wiki/Standalone-renering)
 
-*[Network rendering](https://github.com/Tugcga/SoftLux/wiki/Network-rendering)
+* [Network rendering](https://github.com/Tugcga/SoftLux/wiki/Network-rendering)
