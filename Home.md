@@ -17,3 +17,5 @@
 * [Denoising](https://github.com/Tugcga/SoftLux/wiki/Denoising)
 
 * [Output channels](https://github.com/Tugcga/SoftLux/wiki/Output-channels)
+
+* [Standalone rendering](https://github.com/Tugcga/SoftLux/wiki/Standalone-renering)
