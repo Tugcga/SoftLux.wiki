@@ -8,6 +8,8 @@
 
 * [Cameras](https://github.com/Tugcga/SoftLux/wiki/Cameras)
 
+* [Materials](https://github.com/Tugcga/SoftLux/wiki/Materials)
+
 * [Mesh shapes](https://github.com/Tugcga/SoftLux/wiki/Mesh-shapes)
 
 [Rendering](https://github.com/Tugcga/SoftLux/wiki/Rendering)
