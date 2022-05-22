@@ -11,3 +11,5 @@
 [Rendering](https://github.com/Tugcga/SoftLux/wiki/Rendering)
 
 * [Image piplines](https://github.com/Tugcga/SoftLux/wiki/Image-piplines)
+
+* [Denoising](https://github.com/Tugcga/SoftLux/wiki/Denoising)
