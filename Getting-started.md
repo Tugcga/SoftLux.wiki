@@ -57,8 +57,8 @@ It works! Here we see that the renderer understand
 
 ![14](https://user-images.githubusercontent.com/38164660/169869115-b925c276-9043-4b9a-b7eb-91e6e3250456.png)
 
-**Step 12.** In the render settings set the sampler type to ```Metropolis``` and increase samples count to ```1024```
+**Step 12.** In the render settings set the sampler type to ```Metropolis``` and increase samples count to ```1024```. Render result with background gradient
 
-![Scene_Default_Pass_Main 1](https://user-images.githubusercontent.com/38164660/169869786-3974da5b-41e4-4bac-846b-ff2fdb975746.png)
+![Scene_Default_Pass_Main 1](https://user-images.githubusercontent.com/38164660/169870822-9dfaa8cf-7d37-486f-8e88-3ab9ce0dec8f.png)
 
 
