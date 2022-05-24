@@ -1,25 +1,25 @@
 ### Table of content
 
-[Getting started](https://github.com/Tugcga/SoftLux/wiki/Getting-started)
+[0.Getting started](https://github.com/Tugcga/SoftLux/wiki/Getting-started)
 
-[Scene](https://github.com/Tugcga/SoftLux/wiki/Scene)
+[1.0Scene](https://github.com/Tugcga/SoftLux/wiki/Scene)
 
-* [Lights](https://github.com/Tugcga/SoftLux/wiki/Lights)
+* [1.1. Lights](https://github.com/Tugcga/SoftLux/wiki/Lights)
 
-* [Cameras](https://github.com/Tugcga/SoftLux/wiki/Cameras)
+* [1.2. Cameras](https://github.com/Tugcga/SoftLux/wiki/Cameras)
 
-* [Materials](https://github.com/Tugcga/SoftLux/wiki/Materials)
+* [1.3. Materials](https://github.com/Tugcga/SoftLux/wiki/Materials)
 
-* [Mesh shapes](https://github.com/Tugcga/SoftLux/wiki/Mesh-shapes)
+* [1.4. Mesh shapes](https://github.com/Tugcga/SoftLux/wiki/Mesh-shapes)
 
-[Rendering](https://github.com/Tugcga/SoftLux/wiki/Rendering)
+[2. Rendering](https://github.com/Tugcga/SoftLux/wiki/Rendering)
 
-* [Image piplines](https://github.com/Tugcga/SoftLux/wiki/Image-piplines)
+* [2.1. Image piplines](https://github.com/Tugcga/SoftLux/wiki/Image-piplines)
 
-* [Denoising](https://github.com/Tugcga/SoftLux/wiki/Denoising)
+* [2.2. Denoising](https://github.com/Tugcga/SoftLux/wiki/Denoising)
 
-* [Output channels](https://github.com/Tugcga/SoftLux/wiki/Output-channels)
+* [2.3. Output channels](https://github.com/Tugcga/SoftLux/wiki/Output-channels)
 
-* [Standalone rendering](https://github.com/Tugcga/SoftLux/wiki/Standalone-renering)
+* [2.4. Standalone rendering](https://github.com/Tugcga/SoftLux/wiki/Standalone-renering)
 
-* [Network rendering](https://github.com/Tugcga/SoftLux/wiki/Network-rendering)
+* [2.5. Network rendering](https://github.com/Tugcga/SoftLux/wiki/Network-rendering)
