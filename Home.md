@@ -1,8 +1,8 @@
 ### Table of content
 
-[0.Getting started](https://github.com/Tugcga/SoftLux/wiki/Getting-started)
+[0. Getting started](https://github.com/Tugcga/SoftLux/wiki/Getting-started)
 
-[1.0Scene](https://github.com/Tugcga/SoftLux/wiki/Scene)
+[1. Scene](https://github.com/Tugcga/SoftLux/wiki/Scene)
 
 * [1.1. Lights](https://github.com/Tugcga/SoftLux/wiki/Lights)
 
