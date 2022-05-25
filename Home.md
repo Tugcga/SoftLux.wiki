@@ -12,6 +12,8 @@
 
 * [1.4. Mesh shapes](https://github.com/Tugcga/SoftLux/wiki/1.4.-Mesh-shapes)
 
+* [1.5. Sun and Sky](https://github.com/Tugcga/SoftLux/wiki/1.5.-Sun-and-Sky)
+
 [2. Rendering](https://github.com/Tugcga/SoftLux/wiki/2.-Rendering)
 
 * [2.1. Image piplines](https://github.com/Tugcga/SoftLux/wiki/2.1.-Image-piplines)
