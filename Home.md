@@ -16,6 +16,8 @@
 
 * [1.6. Image textures](https://github.com/Tugcga/SoftLux/wiki/1.6.-Image-textures)
 
+* [1.7. Bump and normal map](https://github.com/Tugcga/SoftLux/wiki/1.7.-Bump-and-normal-map)
+
 [2. Rendering](https://github.com/Tugcga/SoftLux/wiki/2.-Rendering)
 
 * [2.1. Image piplines](https://github.com/Tugcga/SoftLux/wiki/2.1.-Image-piplines)
