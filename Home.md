@@ -14,6 +14,8 @@
 
 * [1.5. Sun and Sky](https://github.com/Tugcga/SoftLux/wiki/1.5.-Sun-and-Sky)
 
+* [1.6. Image textures](https://github.com/Tugcga/SoftLux/wiki/1.6.-Image-textures)
+
 [2. Rendering](https://github.com/Tugcga/SoftLux/wiki/2.-Rendering)
 
 * [2.1. Image piplines](https://github.com/Tugcga/SoftLux/wiki/2.1.-Image-piplines)
