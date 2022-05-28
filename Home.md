@@ -20,6 +20,8 @@
 
 * [1.8. Hair and strands](https://github.com/Tugcga/SoftLux/wiki/1.8.-Hair-and-strands)
 
+* [1.9. Instances](https://github.com/Tugcga/SoftLux/wiki/1.9.-Instances)
+
 [2. Rendering](https://github.com/Tugcga/SoftLux/wiki/2.-Rendering)
 
 * [2.1. Image piplines](https://github.com/Tugcga/SoftLux/wiki/2.1.-Image-piplines)
