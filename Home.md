@@ -31,3 +31,5 @@
 * [2.3. Output channels](https://github.com/Tugcga/SoftLux/wiki/2.3.-Output-channels)
 
 * [2.4. Standalone rendering](https://github.com/Tugcga/SoftLux/wiki/2.4.-Standalone-renering)
+
+* [2.5. Baking](https://github.com/Tugcga/SoftLux/wiki/2.5.-Baking)
