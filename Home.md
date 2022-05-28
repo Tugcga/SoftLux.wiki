@@ -18,6 +18,8 @@
 
 * [1.7. Bump and normal map](https://github.com/Tugcga/SoftLux/wiki/1.7.-Bump-and-normal-map)
 
+* [1.8. Hair and strands](https://github.com/Tugcga/SoftLux/wiki/1.8.-Hair-and-strands)
+
 [2. Rendering](https://github.com/Tugcga/SoftLux/wiki/2.-Rendering)
 
 * [2.1. Image piplines](https://github.com/Tugcga/SoftLux/wiki/2.1.-Image-piplines)
