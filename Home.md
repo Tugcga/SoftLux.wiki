@@ -33,3 +33,7 @@
 * [2.4. Standalone rendering](https://github.com/Tugcga/SoftLux/wiki/2.4.-Standalone-renering)
 
 * [2.5. Baking](https://github.com/Tugcga/SoftLux/wiki/2.5.-Baking)
+
+* [2.6. Shadow catcher](https://github.com/Tugcga/SoftLux/wiki/2.6.-Shadow-catcher)
+
+* [2.7. Quality](https://github.com/Tugcga/SoftLux/wiki/2.7.-Quality)
