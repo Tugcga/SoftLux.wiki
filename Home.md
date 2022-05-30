@@ -39,3 +39,5 @@
 * [2.6. Shadow catcher](https://github.com/Tugcga/SoftLux/wiki/2.6.-Shadow-catcher)
 
 * [2.7. Quality](https://github.com/Tugcga/SoftLux/wiki/2.7.-Quality)
+
+[3. Cycles vs LuxCore](https://github.com/Tugcga/SoftLux/wiki/3.-Cycles-vs-LuxCore)
